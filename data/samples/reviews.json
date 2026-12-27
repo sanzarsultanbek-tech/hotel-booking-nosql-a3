@@ -1,0 +1,23 @@
+{
+  "_id": {
+    "$oid": "66d400000000000000000001"
+  },
+  "hotelId": {
+    "$oid": "66a100000000000000000001"
+  },
+  "bookingId": {
+    "$oid": "66c3000000000000000000f7"
+  },
+  "guest": {
+    "_id": {
+      "$oid": "66b200000000000000000007"
+    },
+    "displayName": "Dana"
+  },
+  "rating": 5,
+  "title": "Excellent stay",
+  "text": "Quiet room, fast check-in and a very good breakfast.",
+  "createdAt": {
+    "$date": "2026-12-18T09:30:00Z"
+  }
+}

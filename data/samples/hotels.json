@@ -1,0 +1,135 @@
+{
+  "_id": {
+    "$oid": "66a100000000000000000001"
+  },
+  "name": "Steppe Crown Hotel",
+  "city": "Astana",
+  "address": "Kabanbay Batyr Ave 21",
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      71.4066,
+      51.1089
+    ]
+  },
+  "stars": 4,
+  "status": "active",
+  "description": "Business hotel near the EXPO district with a 24-hour front desk.",
+  "amenities": [
+    "wifi",
+    "parking",
+    "breakfast",
+    "gym",
+    "airport_transfer"
+  ],
+  "photos": [
+    "https://img.example.com/steppe-crown/lobby.jpg",
+    "https://img.example.com/steppe-crown/deluxe.jpg"
+  ],
+  "roomTypes": [
+    {
+      "_id": {
+        "$oid": "66a1000000000000000000a1"
+      },
+      "name": "Deluxe Double",
+      "capacity": 2,
+      "bedType": "king",
+      "sizeM2": 28,
+      "basePrice": 42000,
+      "units": [
+        "301",
+        "302",
+        "303",
+        "304",
+        "305",
+        "306",
+        "307",
+        "308"
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "66a1000000000000000000a2"
+      },
+      "name": "Standard Twin",
+      "capacity": 2,
+      "bedType": "twin",
+      "sizeM2": 22,
+      "basePrice": 30000,
+      "units": [
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208",
+        "209",
+        "210"
+      ]
+    }
+  ],
+  "rating": {
+    "sum": 975,
+    "count": 212,
+    "avg": 4.6
+  },
+  "recentReviews": [
+    {
+      "reviewId": {
+        "$oid": "66d400000000000000000001"
+      },
+      "displayName": "Dana",
+      "rating": 5,
+      "text": "Quiet room, fast check-in and a very good breakfast.",
+      "createdAt": {
+        "$date": "2026-12-18T09:30:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "66d400000000000000000002"
+      },
+      "displayName": "Nurlan",
+      "rating": 4,
+      "text": "Great location near EXPO, parking was a bit crowded.",
+      "createdAt": {
+        "$date": "2026-12-15T17:05:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "66d400000000000000000003"
+      },
+      "displayName": "Madina",
+      "rating": 5,
+      "text": "Clean, warm and friendly staff even late at night.",
+      "createdAt": {
+        "$date": "2026-12-11T08:12:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "66d400000000000000000004"
+      },
+      "displayName": "Timur",
+      "rating": 4,
+      "text": "Comfortable bed and stable Wi-Fi for work.",
+      "createdAt": {
+        "$date": "2026-12-07T19:44:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "66d400000000000000000005"
+      },
+      "displayName": "Aliya",
+      "rating": 5,
+      "text": "The airport transfer arrived on time. Will return.",
+      "createdAt": {
+        "$date": "2026-12-02T12:20:00Z"
+      }
+    }
+  ]
+}

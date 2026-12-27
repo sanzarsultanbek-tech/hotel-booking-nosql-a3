@@ -1,0 +1,85 @@
+{
+  "_id": {
+    "$oid": "66c300000000000000000001"
+  },
+  "bookingNo": "HB-2026-104587",
+  "guest": {
+    "_id": {
+      "$oid": "66b200000000000000000001"
+    },
+    "fullName": "Aruzhan Bekova",
+    "phone": "+77015550142"
+  },
+  "hotel": {
+    "_id": {
+      "$oid": "66a100000000000000000001"
+    },
+    "name": "Steppe Crown Hotel",
+    "city": "Astana"
+  },
+  "roomType": {
+    "_id": {
+      "$oid": "66a1000000000000000000a1"
+    },
+    "name": "Deluxe Double"
+  },
+  "rooms": 1,
+  "guestsCount": 2,
+  "checkIn": {
+    "$date": "2027-03-10T00:00:00Z"
+  },
+  "checkOut": {
+    "$date": "2027-03-13T00:00:00Z"
+  },
+  "nights": [
+    {
+      "date": {
+        "$date": "2027-03-10T00:00:00Z"
+      },
+      "price": 42000
+    },
+    {
+      "date": {
+        "$date": "2027-03-11T00:00:00Z"
+      },
+      "price": 42000
+    },
+    {
+      "date": {
+        "$date": "2027-03-12T00:00:00Z"
+      },
+      "price": 48000
+    }
+  ],
+  "totalAmount": 132000,
+  "currency": "KZT",
+  "status": "confirmed",
+  "statusHistory": [
+    {
+      "status": "pending",
+      "at": {
+        "$date": "2026-12-20T14:02:10Z"
+      }
+    },
+    {
+      "status": "confirmed",
+      "at": {
+        "$date": "2026-12-20T14:03:05Z"
+      }
+    }
+  ],
+  "payments": [
+    {
+      "type": "deposit",
+      "method": "kaspi",
+      "amount": 42000,
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-20T14:03:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-12-20T14:02:10Z"
+  }
+}

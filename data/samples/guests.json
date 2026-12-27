@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "66b200000000000000000001"
+  },
+  "fullName": "Aruzhan Bekova",
+  "email": "aruzhan.bekova@example.kz",
+  "phone": "+77015550142",
+  "country": "KZ",
+  "preferredLanguage": "kk",
+  "passwordHash": "$2b$12$Q9x1m7Lk3vTzB0cYpR4eUuJ6nWf2sHdA8gVbN5oC1iXqE7rZtKyMa",
+  "wishlist": [
+    {
+      "$oid": "66a100000000000000000001"
+    },
+    {
+      "$oid": "66a100000000000000000014"
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-04-02T11:15:00Z"
+  }
+}
