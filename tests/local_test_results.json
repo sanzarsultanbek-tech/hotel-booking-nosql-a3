@@ -1,0 +1,16 @@
+{
+  "server": "9.0.9",
+  "search": {
+    "hotel": "Steppe Crown Hotel",
+    "fromPrice": 132000,
+    "roomType": "Deluxe Double"
+  },
+  "bookingFreeAfter": [
+    5,
+    4,
+    1
+  ],
+  "soldOutRollback": true,
+  "hotelPage": "Steppe Crown Hotel",
+  "scope": "PyMongo equivalent of mongosh operations 1, 2, 3; single-month example"
+}
